@@ -9,7 +9,7 @@ message := "Let's try our best"
 global fcounter := 0 ; a counter to use in file name
 TrayTip, Have a nice day!, %message%, 1, 17
 
-Run, % "obsidian://open?vault=Diary&file=DailyNoteImages%2FDaily%20Notes"
+Run, % "obsidian://open?vault=Diary&file=Notes%2FDaily%20Notes"
 
 #include %A_ScriptDir%\concepts-wacom.ahk
 ;#include %A_ScriptDir%\danshari.ahk
