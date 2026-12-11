@@ -11,7 +11,12 @@ SetTitleMatchMode, 2
 ; ======================================================================================
 global tempClip
 
+F12::
+msgbox, I work
+return
+
 LShift & XButton1::
+Numpad5::
 Clipboard := ""
 SendInput ^c ;copy selected text
 ClipWait, 0.5
@@ -19,6 +24,7 @@ tempClip := Clipboard
 return
 	
 LShift & XButton2::
+Numpad6::
 clip := Clipboard
 Clipboard := ""
 Clipboard := tempClip

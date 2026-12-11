@@ -130,7 +130,7 @@ filePath := "D:\Code\My writings\日本語ノート.md"
 saveToFile(filePath)
 return
 
-!k::  ;keep
+>!k::  ;keep
 if (A_computername == "PERSONALLAPTOP")
 {
 	filePath := "G:\Other computers\Naresome\Diary\Diary\Nihongo Keep.md"

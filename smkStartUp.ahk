@@ -16,6 +16,7 @@ SetTitleMatchMode, 2
 
 ; For copy, cut, paste
 #include %A_ScriptDir%\basiliskV2.ahk
+
 #include %A_ScriptDir%\copyPaste.ahk
 
 ; For searching on the internet or local app
@@ -33,7 +34,7 @@ SetTitleMatchMode, 2
 ; evgaX15
 #include %A_ScriptDir%\evgaX15.ahk
 
-!k::  ;keep
+>!k::  ;keep
 filePath := "D:\AHK_CreoParametric\AHK_CreoParametric\DesktopAutomation\keep_cdmi.txt" 
 saveToFile(filePath)
 return

@@ -34,9 +34,24 @@ searchFunction(normalizeSearchkey(setClipboard(),, True), "https://translate.goo
 return
 
 RControl & Numpad2:: ; Copy selected text and search with mazii in default browser----
-!m::
+>!m::
 searchFunction(normalizeSearchkey(setClipboard(), False), "https://mazii.net/search/word?dict=javi&query=", "&hl=vi-VN")
 return
+
+<!m:: ; weblio
+searchFunction(normalizeSearchkey(setClipboard(), False), "https://www.weblio.jp/content/")
+return
+
+
+; Kotomora
+<!k::
+searchText := setClipboard()
+if (RegExMatch(searchText, "^[a-zA-Z]")) ; english
+	searchFunction(normalizeSearchkey(searchText, False), "https://kotomora.com/en/ja/guide/")
+else
+	searchFunction(normalizeSearchkey(searchText, False), "https://kotomora.com/en/ja/word/")
+return
+
 
 !c:: ;look up on alc
 searchFunction(normalizeSearchkey(setClipboard()), "https://eow.alc.co.jp/search?q=")

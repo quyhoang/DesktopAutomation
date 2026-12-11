@@ -398,3 +398,10 @@ Rungs evaluated earlier still see the old value until the next scan.
 
 So the program is not "read everything, then update everything". Only the physical inputs and physical output terminals work that way.
 
+A latch is a memory element that remembers a state even after the original signal disappears.
+
+Do you feel comfortable speaking Japanese, do you feel comfortable communicating in Japanese
+
+
+拠り所
+
